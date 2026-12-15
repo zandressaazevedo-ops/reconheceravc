@@ -1,0 +1,9 @@
+{
+  "name": "alerta-avc-pwa",
+  "private": true,
+  "scripts": {
+    "css": "tailwindcss -c tailwind.config.js -i input.css -o ../site/styles.css --minify",
+    "css:watch": "tailwindcss -c tailwind.config.js -i input.css -o ../site/styles.css --watch"
+  },
+  "devDependencies": { "tailwindcss": "3.4.17" }
+}

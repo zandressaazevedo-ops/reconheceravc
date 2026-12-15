@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alerta AVC</title>
+<meta name="description" content="Guia passo a passo para reconhecer os sinais de AVC pelo BE-FAST e ligar para o 192.">
+<meta name="theme-color" content="#141517">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Alerta AVC">
+<meta name="format-detection" content="telephone=no">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" sizes="192x192" href="icons/icon-192.png">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body class="min-h-full bg-sinal text-ink dark:bg-[#1a1b1e] dark:text-[#f3f3f1]">
+<div class="mx-auto flex min-h-[100svh] w-full max-w-[480px] flex-col bg-white shadow-[0_0_0_1px_#d8d7d0] dark:bg-[#121315] dark:shadow-[0_0_0_1px_#34363a] sm:my-6 sm:min-h-[min(860px,calc(100svh-48px))] sm:overflow-hidden sm:rounded-[28px]">
+  <header id="topo" class="flex min-h-16 items-center gap-2 bg-ink px-4 pb-3 pt-[max(12px,env(safe-area-inset-top))] text-white"></header>
+  <main id="tela" class="flex flex-1 flex-col gap-4 px-4 pb-6 pt-5 sm:px-5" aria-live="polite"></main>
+  <footer class="border-t border-line px-4 pb-[max(16px,env(safe-area-inset-bottom))] pt-3 text-[13px] text-mut dark:border-[#34363a] dark:text-[#b3b5b9]">
+    Ferramenta educativa do projeto de extensão Reconheça o AVC (Enfermagem USF). Não faz diagnóstico. Na dúvida, ligue 192.
+  </footer>
+</div>
+<div id="aviso" role="status" class="pointer-events-none fixed bottom-6 left-1/2 -translate-x-1/2 rounded-xl bg-ink px-4 py-3 font-bold text-white opacity-0 transition-opacity"></div>
+<noscript><p class="p-4">Ative o JavaScript para usar o Alerta AVC. Em caso de suspeita de AVC, ligue 192.</p></noscript>
+<script src="app.js"></script>
+</body>
+</html>

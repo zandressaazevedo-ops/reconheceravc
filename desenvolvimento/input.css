@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body { height: 100%; }
+  body { font-family: "Atkinson Hyperlegible", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; font-size: 17px; line-height: 1.5; overflow-x: clip; }
+  *, *::before, *::after { min-width: 0; }
+  button, a, label { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  input, textarea { font-size: 17px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+}
+
+@layer components {
+  .btn { @apply flex w-full min-h-[60px] items-center justify-center gap-2 rounded-2xl border-2 border-ink bg-white px-4 py-3 text-center text-[19px] font-bold text-ink no-underline active:translate-y-px dark:border-[#f3f3f1] dark:bg-[#121315] dark:text-[#f3f3f1]; }
+  .btn:focus-visible, .chip:focus-visible, .voz:focus-visible { @apply outline outline-[3px] outline-offset-[3px] outline-alerta; }
+  .btn-sinal { @apply border-ink bg-sinal text-ink dark:border-sinal dark:bg-sinal dark:text-ink; }
+  .btn-alerta { @apply min-h-[72px] border-alerta bg-alerta text-[22px] text-white dark:border-alerta dark:bg-alerta dark:text-white; }
+  .btn-leve { @apply min-h-[52px] border-line text-[17px] font-normal dark:border-[#34363a]; }
+  .chip { @apply flex min-h-[56px] w-full items-center gap-3 rounded-2xl border-2 border-line bg-white px-4 py-2 text-left text-[17px] dark:border-[#34363a] dark:bg-[#121315]; }
+  .chip[aria-pressed="true"] { @apply border-ink bg-sinal text-ink dark:border-sinal; }
+  .caixa { @apply grid h-6 w-6 flex-none place-items-center rounded-md border-2 border-current font-bold; }
+  .voz { @apply min-h-[44px] rounded-xl border-[1.5px] border-[#6a6c70] px-3 py-2 text-[15px] text-white; }
+  .voz[aria-pressed="true"] { @apply border-sinal bg-sinal text-ink; }
+  .fig { @apply rounded-2xl bg-suave p-2 dark:bg-[#1c1e21]; }
+  .fig svg { @apply block h-auto w-full; }
+  .fig text { font: 700 13px system-ui, sans-serif; fill: #53555a; }
+  .titulo { @apply m-0 text-[29px] font-bold leading-[1.1] tracking-[-0.02em] sm:text-[32px]; text-wrap: balance; }
+  .campo { @apply w-full rounded-xl border-2 border-line bg-white p-3 dark:border-[#34363a] dark:bg-[#121315]; }
+}
